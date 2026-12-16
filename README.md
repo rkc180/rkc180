@@ -2,7 +2,7 @@
 
 - MSc student in Computer Science at the University of Copenhagen (expected June 2028).
 - BSc in Computer Science, specializing in Data Science.
-- Interested in machine learning, randomized algorithms, databases, and software engineering.
+- Interested in machine learning, randomized algorithms, and software engineering.
 
 ## Technical Skills
 
