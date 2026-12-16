@@ -2,7 +2,7 @@
 
 - MSc student in Computer Science at the University of Copenhagen (expected June 2028).
 - BSc in Computer Science, specializing in Data Science.
-- Interested in machine learning, randomized algorithms, databases and software engineering.
+- Interested in machine learning, randomized algorithms, databases, and software engineering.
 
 ## Technical Skills
 
@@ -22,7 +22,7 @@
 ![pandas](https://img.shields.io/badge/pandas-50417B?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-35678E?style=flat&logo=numpy&logoColor=white)
 
-**Backend & Databases**
+**Frameworks & Databases**
 
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
@@ -33,4 +33,3 @@
 ![Unix](https://img.shields.io/badge/Unix-475569?style=flat)
 ![Conda](https://img.shields.io/badge/Conda-237A40?style=flat&logo=anaconda&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-35678E?style=flat&logo=pytest&logoColor=white)
-
