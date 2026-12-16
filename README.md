@@ -1,4 +1,4 @@
-# Christoffer Harbo Andersen
+# Christoffer H. Andersen
 
 - MSc student in Computer Science at the University of Copenhagen (expected June 2028).
 - BSc in Computer Science, specializing in Data Science.
