@@ -33,11 +33,3 @@
 ![Conda](https://img.shields.io/badge/Conda-237A40?style=flat&logo=anaconda&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-35678E?style=flat&logo=pytest&logoColor=white)
 
-## Selected Projects
-
-| Project | Description | Technologies |
-| --- | --- | --- |
-| **[Bachelor's Thesis — Differential Privacy](https://github.com/USERNAME/REPOSITORY)** | Implemented and benchmarked a dithered Gaussian mechanism as an alternative to the standard Gaussian mechanism for differentially private machine learning, including integration with Opacus. | Python, Cython, PyTorch, Opacus |
-| **[Fake News Classification](https://github.com/USERNAME/REPOSITORY)** | Machine learning project focused on classifying news articles as real or fake using text data. | Machine learning, Python |
-| **[Breakout](https://github.com/USERNAME/REPOSITORY)** | Implementation of the classic arcade game, incorporating object-oriented design, SOLID principles, event-driven architecture, design patterns, and comprehensive unit and bottom-up integration testing. | C#, .NET |
-
